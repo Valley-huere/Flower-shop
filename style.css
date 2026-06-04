@@ -1,0 +1,157 @@
+body {
+   background-color: #f0bbe8; 
+   color: #ad57a0;
+}
+
+header {
+    background-color: #ff9ef0;
+    color: #b05ca3;
+    padding: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.menu {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    gap: 50px;
+    color: #b05ca3;
+}
+
+.element-menu {
+    text-decoration: none;
+    gap: 50px;
+    color: #b05ca3;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    margin: 15px;
+}
+
+.main-h {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-bottom: 50px;
+}
+
+.headline {
+    display: flex;
+    justify-content: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.main-t {
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    border-radius: 10%;
+    background-color: #d176c3;
+    color: #7a316f;
+    border: 2px dashed #edc9e8;
+    height: 90px;
+    padding: 35px;
+    margin: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+button:hover {
+    background-color: #97558d;
+    color: #451c3f;
+}
+
+.button {
+    border-radius: 10%;
+    background-color: #d176c3;
+    color: #7a316f;
+    border: 2px dashed #edc9e8;
+    height: 90px;
+    padding: 35px;
+    margin: 20px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #97558d;
+    color: #451c3f;
+}
+
+footer {
+    background-color: #ff9ef0;
+    color: #b05ca3;
+    padding: 30px;
+    display: flex;
+    gap: 50px;
+    justify-content: space-between;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+img {
+    width: 300px;
+    height: 290px;
+    border-radius: 15px;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    align-items:start;
+    background-color: #ebc7e5;
+    width: 100%;
+    border: 2px dashed #eda8e4;
+    border-radius: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0 auto;
+    gap: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.text {
+    font-weight: lighter;
+}
+
+.card {
+    width: 300px;
+    background-color: #ffc7ef;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+label {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 15px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+form {
+    width: 260px;
+    background-color: #ffaaf2;
+    border-radius: 25px;
+    display: flex;
+    border: 3px dashed #ff9df0;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 25px;
+}
+
+.form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.forms input, .forms label{
+      padding: 3px;
+}
+
